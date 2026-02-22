@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="script.js" defer></script>
+
+    <title>Guess It!</title>
+</head>
+
+<body class="bg-cyan-950 min-h-screen selection:text-yellow-300 selection:bg-black ">
+    <div class="flex justify-between px-2 text-xl text-amber-50">
+        <button
+            class="text-xl font-semibold bg-green-600 hover:bg-red-600 transition duration-100 px-2.5 py-1.5 border-0 rounded-2xl outline-0"
+            id="resetBtn">RESET</button>
+        <div>(Between 1 to 20)</div>
+    </div>
+
+    <h1 class="mt-14 text-4xl text-white text-center font-bold">Guess MY Number!</h1>
+
+
+    <div class="relative w-full mt-50 mx-1.5">
+        <hr class="border-2 border-amber-50">
+        <div
+            class="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 w-[200px] h-[200px] bg-amber-50 flex items-center justify-center border-none rounded-2xl">
+            <h1 id="Number" class="text-6xl font-semibold">?</h1>
+        </div>
+    </div>
+
+    <section class="mt-45 flex lg:justify-around md:justify-between sm:justify-between">
+        <div class=" mx-3 w-[300px] h-[100px] border-2 border-amber-200 rounded-2xl" id="left">
+            <input id="num" type="number"
+                class="w-full h-full outline-none bg-transparent text-4xl font-bold text-amber-100"
+                placeholder="Enter a Number">
+            <button class="my-1.5 px-6 py-4 text-3xl font-bold flex items-center justify-center 
+           bg-amber-400 rounded-2xl 
+           hover:bg-amber-950 hover:text-blue-400 transition duration-200" id="chbtn">
+                Check
+            </button>
+
+        </div>
+        <div class="text-amber-200 " id="right">
+            <h1 class="text-2xl" id="message">Start Guessing!</h1>
+            <p class="text-bold">Score: <span id="score">0</span> </p>
+            <p class="text-bold">Highscore: <span id="highscore">00</span> </p>
+        </div>
+    </section>
+
+</body>
+
+</html>
