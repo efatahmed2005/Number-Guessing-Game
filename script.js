@@ -14,13 +14,14 @@ document.getElementById("chbtn").addEventListener("click", function () {
     document.getElementById("Number").textContent = myNumber;
     document.getElementById("message").textContent = "Correct Number";
     document.getElementById("score").textContent = score;
+    document.getElementById("resetBtn").textContent = "Again !";
     // setting high Score
 
     if (score > highScore) {
       highScore = score;
-
-      document.getElementById("highscore").textContent = score;
+      document.getElementById("highscore").textContent = highScore;
     }
+
     document.querySelector("body").classList.add("bg-green-500");
   } else if (guess > myNumber) {
     document.getElementById("message").textContent =
@@ -36,11 +37,11 @@ document.getElementById("chbtn").addEventListener("click", function () {
 });
 const resetFunction = function () {
   document.querySelector("body").classList.remove("bg-green-500");
-  document.getElementById("num").value = 0;
+  document.getElementById("num").value = "";
   myNumber = Math.floor(Math.random() * 20) + 1;
   document.getElementById("Number").textContent = "?";
   document.getElementById("message").textContent = "Start Guessing!";
-
+  document.getElementById("resetBtn").textContent = "RESET";
   score = 20;
   document.getElementById("score").textContent = 0;
 };
